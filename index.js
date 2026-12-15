@@ -30,13 +30,13 @@ const photoRoutes = require("./routes/photo.js");
 const app = express();
 
 const allowedOrigins = [
+  "https://clientkmg.vercel.app/",
   "https://kaimaembe.com",
   "https://www.kaimaembe.com",
   "http://www.kaimaembe.com",
   "http://localhost:5000",
   "http://localhost:5173",
   "http://kaimaembe.com",
-  "https://clientkmg.vercel.app/"
 ];
 
 app.use(express.json());
